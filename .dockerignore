@@ -1,0 +1,12 @@
+*
+!bot.py
+!config.py
+!requirements.txt
+!database/
+!handlers/
+!keyboards/
+!services/
+!templates/
+!utils/
+**/__pycache__/
+**/*.pyc

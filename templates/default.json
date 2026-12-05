@@ -1,0 +1,8 @@
+{
+  "caption": "🎬 {title}\n\n📅 Year: {year}\n🌐 Language: {language}\n🎭 Genre: {genre}\n📂 Category: {category}\n📺 Season: {season}\n🎞 Episode: {episode}\n\n👇 Download your file below.\n\nMetadata and artwork from TMDB.",
+  "images": "auto",
+  "buttons": [
+    {"kind": "download", "text": "📥 Download Now"},
+    {"kind": "direct", "text": "🔗 Direct File Link"}
+  ]
+}
